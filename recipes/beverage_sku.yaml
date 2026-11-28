@@ -1,0 +1,13 @@
+# 饮料品类 SKU 判别配方
+catalog:
+  categories: ["饮料"]
+  max_sku: 500
+encoder:
+  mode: fine          # 细粒度编码器（聚焦口味标签区）
+  skill: 1.0
+fusion:
+  out_dim: 32
+  weight_visual: 0.6  # 视觉侧重（标签区是主要信号）
+query:
+  top_k: 5
+  rerank: true

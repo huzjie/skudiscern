@@ -1,0 +1,11 @@
+# 高精确匹配（严口径）：只保留属性完全一致的候选
+catalog:
+  categories: ["饮料", "洗护", "调味", "零食"]
+  max_sku: 1000
+encoder:
+  mode: fine
+  skill: 1.0
+query:
+  top_k: 1
+  rerank: true
+  strict: true       # 属性不一致的候选直接剔除

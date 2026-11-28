@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skudiscern"
+version = "1.0.0"
+description = "细粒度多模态商品 SKU 判别引擎：解决包装近似商品的细粒度区分"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "skudiscern contributors" }]
+keywords = ["sku", "fine-grained", "multimodal", "e-commerce", "discrimination", "retrieval"]
+
+[project.scripts]
+skudiscern = "skudiscern.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["skudiscern*"]

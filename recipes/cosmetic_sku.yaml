@@ -1,0 +1,13 @@
+# 洗护品类（香型近似）配方：香型差异更细微，视觉侧重更高
+catalog:
+  categories: ["洗护"]
+  max_sku: 500
+encoder:
+  mode: fine
+  skill: 1.0
+fusion:
+  out_dim: 32
+  weight_visual: 0.7  # 香型标签区更小，更依赖视觉细粒度
+query:
+  top_k: 5
+  rerank: true

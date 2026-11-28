@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: skudiscern-config
+  namespace: skudiscern
+data:
+  config.yaml: |
+    encoder_mode: fine
+    encoder_skill: 1.0
+    text_dim: 64
+    fusion_dim: 32
+    top_k: 5
+    server:
+      host: 0.0.0.0
+      port: 8000

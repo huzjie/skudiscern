@@ -1,0 +1,10 @@
+# 高召回优先：Top-K 更大，召回优先再重排
+catalog:
+  categories: ["饮料"]
+  max_sku: 500
+encoder:
+  mode: fine
+  skill: 1.0
+query:
+  top_k: 20
+  rerank: true

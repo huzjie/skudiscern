@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: skudiscern
+  namespace: skudiscern
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: skudiscern
+  template:
+    metadata:
+      labels:
+        app: skudiscern
+    spec:
+      containers:
+        - name: skudiscern
+          image: skudiscern:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          volumeMounts:
+            - name: config
+              mountPath: /app/config.yaml
+              subPath: config.yaml
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+      volumes:
+        - name: config
+          configMap:
+            name: skudiscern-config

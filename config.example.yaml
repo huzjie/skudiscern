@@ -1,0 +1,10 @@
+# skudiscern 配置示例（复制为 config.yaml 使用）
+catalog_seed: skudiscern-catalog
+encoder_mode: fine        # fine | coarse | mock
+encoder_skill: 1.0        # mock 模式下的判别能力 0~1
+text_dim: 64
+fusion_dim: 32
+top_k: 5
+server:
+  host: 127.0.0.1
+  port: 8000

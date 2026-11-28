@@ -1,0 +1,13 @@
+.git
+__pycache__
+*.pyc
+tests
+examples
+docs
+benchmarks
+prompts
+recipes
+_venv
+.env
+data
+artifacts
